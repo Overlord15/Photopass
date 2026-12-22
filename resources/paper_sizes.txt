@@ -1,0 +1,156 @@
+Paper size / Name | Dimensions (mm)
+4A0 | 1682 x 2378
+2A0 | 1189 x 1682
+A0 | 841 x 1189
+A1 | 594 x 841
+A2 | 420 x 594
+A3 | 297 x 420
+A4 | 210 x 297
+A5 | 148 x 210
+A6 | 105 x 148
+A7 | 74 x 105
+A8 | 52 x 74
+A9 | 37 x 52
+A10 | 26 x 37
+B0 (ISO) | 1000 x 1414
+B1 (ISO) | 707 x 1000
+B2 (ISO) | 500 x 707
+B3 (ISO) | 353 x 500
+B4 (ISO) | 250 x 353
+B5 (ISO) | 176 x 250
+B6 (ISO) | 125 x 176
+B7 (ISO) | 88 x 125
+B8 (ISO) | 62 x 88
+B9 (ISO) | 44 x 62
+B10 (ISO) | 31 x 44
+JIS B0 | 1030 x 1456
+JIS B1 | 728 x 1030
+JIS B2 | 515 x 728
+JIS B3 | 364 x 515
+JIS B4 | 257 x 364
+JIS B5 | 182 x 257
+JIS B6 | 128 x 182
+JIS B7 | 91 x 128
+JIS B8 | 64 x 91
+JIS B9 | 45 x 64
+JIS B10 | 32 x 45
+C0 | 917 x 1297
+C1 | 648 x 917
+C2 | 458 x 648
+C3 | 324 x 458
+C4 | 229 x 324
+C5 | 162 x 229
+C6 | 114 x 162
+C7 | 81 x 114
+C8 | 57 x 81
+C9 | 40 x 57
+C10 | 28 x 40
+Letter | 215.9 x 279.4
+Legal | 215.9 x 355.6
+Junior Legal | 127 x 203.2
+Half Letter | 139.7 x 215.9
+Executive | 184.15 x 266.7
+Statement | 139.7 x 215.9
+Government Letter | 203.2 x 266.7
+Government Legal | 215.9 x 330.2
+Tabloid | 279.4 x 431.8
+Ledger | 431.8 x 279.4
+ANSI A | 215.9 x 279.4
+ANSI B | 279.4 x 431.8
+ANSI C | 431.8 x 558.8
+ANSI D | 558.8 x 863.6
+ANSI E | 863.6 x 1117.6
+ANSI F | 711.2 x 1016
+ARCH A | 228.6 x 304.8
+ARCH B | 304.8 x 457.2
+ARCH C | 457.2 x 609.6
+ARCH D | 609.6 x 914.4
+ARCH E | 914.4 x 1219.2
+ARCH E1 | 762 x 1066.8
+ARCH E2 | 660.4 x 965.2
+ARCH E3 | 685.8 x 990.6
+F4 | 210 x 330
+Foolscap | 203.2 x 330.2
+Folio | 215.9 x 330.2
+Quarto | 215.9 x 279.4
+Demy | 444.5 x 571.5
+Crown | 381 x 508
+Royal | 508 x 635
+Elephant | 584.2 x 711.2
+Double Elephant | 673.1 x 1016
+2 x 3 Photo | 50.8 x 76.2
+3 x 5 Photo | 76.2 x 127
+3.5 x 5 Photo | 88.9 x 127
+4 x 6 Photo | 101.6 x 152.4
+5 x 5 Photo | 127 x 127
+5 x 7 Photo | 127 x 177.8
+6 x 8 Photo | 152.4 x 203.2
+8 x 8 Photo | 203.2 x 203.2
+8 x 10 Photo | 203.2 x 254
+10 x 12 Photo | 254 x 304.8
+10 x 15 Photo | 254 x 381
+11 x 14 Photo | 279.4 x 355.6
+12 x 16 Photo | 304.8 x 406.4
+12 x 18 Photo | 304.8 x 457.2
+13 x 19 / A3+ | 330.2 x 482.6
+16 x 20 Photo | 406.4 x 508
+20 x 24 Photo | 508 x 609.6
+20 x 30 Photo | 508 x 762
+24 x 36 Photo | 609.6 x 914.4
+9 x 13 cm Photo | 90 x 130
+10 x 15 cm Photo | 100 x 150
+13 x 18 cm Photo | 130 x 180
+15 x 20 cm Photo | 150 x 200
+15 x 21 cm Photo | 150 x 210
+20 x 25 cm Photo | 200 x 250
+20 x 30 cm Photo | 200 x 300
+24 x 30 cm Photo | 240 x 300
+30 x 40 cm Photo | 300 x 400
+30 x 45 cm Photo | 300 x 450
+40 x 50 cm Photo | 400 x 500
+40 x 60 cm Photo | 400 x 600
+50 x 70 cm Photo | 500 x 700
+60 x 90 cm Photo | 600 x 900
+12 x 18 Poster | 304.8 x 457.2
+16 x 20 Poster | 406.4 x 508
+18 x 24 Poster | 457.2 x 609.6
+20 x 30 Poster | 508 x 762
+22 x 28 Poster | 558.8 x 711.2
+24 x 36 Poster | 609.6 x 914.4
+27 x 39 Poster | 685.8 x 990.6
+28 x 40 Poster | 711.2 x 1016
+30 x 40 Poster | 762 x 1016
+30 x 42 Poster | 762 x 1066.8
+36 x 48 Poster | 914.4 x 1219.2
+40 x 60 Poster | 1016 x 1524
+42 x 60 Poster | 1066.8 x 1524
+48 x 72 Poster | 1219.2 x 1828.8
+DL Envelope | 110 x 220
+US No. 6 3/4 Envelope | 92.1 x 165.1
+US No. 9 Envelope | 98.4 x 225.4
+US No. 10 Envelope | 104.8 x 241.3
+Monarch Envelope | 98.4 x 190.5
+A2 Invitation Envelope | 111.1 x 146.1
+A6 Envelope | 120.7 x 165.1
+A7 Envelope | 133.4 x 184.2
+A9 Envelope | 146.1 x 222.3
+A10 Envelope | 152.4 x 241.3
+Square Envelope | 155 x 155
+Japanese Hagaki | 100 x 148
+Double Hagaki | 200 x 148
+3 x 5 Index Card | 76.2 x 127
+4 x 6 Index Card | 101.6 x 152.4
+5 x 8 Index Card | 127 x 203.2
+Business Card (International) | 90 x 54
+Business Card (US) | 88.9 x 50.8
+European Business Card | 85 x 55
+ID Card / CR80 | 85.6 x 54
+Square Postcard | 148 x 148
+7 x 10 | 177.8 x 254
+9 x 12 | 228.6 x 304.8
+11 x 14 | 279.4 x 355.6
+12 x 18 | 304.8 x 457.2
+14 x 17 | 355.6 x 431.8
+18 x 22 | 457.2 x 558.8
+
+

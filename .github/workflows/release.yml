@@ -1,0 +1,48 @@
+name: Build and release AppImage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      # git must be installed before checkout to get the commit history
+      - name: Install dependencies
+        run: |
+          pacman -Syu --noconfirm --needed git github-cli sudo file \
+            cmake gcc make wget qt6-base qt6-svg qt6-wayland
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build AppImage
+        run: bash build-appimage.sh
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          prev=$(git describe --tags --abbrev=0 --match 'v*-build.*' 2>/dev/null || true)
+          git log --pretty='- %s (%h)' ${prev:+"$prev..HEAD"} > notes.md
+
+          tag="v1.0-build.$GITHUB_RUN_NUMBER"
+          gh release create "$tag" Photopass-*.AppImage \
+            --target "$GITHUB_SHA" \
+            --title "Photopass $tag" \
+            --notes-file notes.md

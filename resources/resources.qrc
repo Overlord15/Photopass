@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="paper_sizes.txt">paper_sizes.txt</file>
+    </qresource>
+</RCC>

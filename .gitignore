@@ -1,0 +1,30 @@
+# ignore everything by default
+*
+
+# look inside folders
+!*/
+
+# source code and resources
+!src/**/*.cpp
+!src/**/*.h
+!resources/*.txt
+!resources/*.qrc
+
+# needed to build and package
+!CMakeLists.txt
+!build-appimage.sh
+!Photopass.desktop
+!Photopass.svg
+
+# automatic release workflow
+!.github/workflows/*.yml
+
+# docs and this file
+!README.md
+!.gitignore
+
+# never include build output (keep these last)
+build/
+build-appimage/
+AppDir/
+squashfs-root/

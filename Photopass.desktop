@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Photopass
+Comment=Tile one photo onto a sheet for bulk printing
+Exec=Photopass
+Icon=Photopass
+Categories=Graphics;Photography;
+Terminal=false
