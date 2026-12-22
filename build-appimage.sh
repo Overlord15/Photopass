@@ -14,7 +14,7 @@ export EXTRA_QT_MODULES="svg;waylandcompositor"
 export LINUXDEPLOY_OUTPUT_VERSION="$VERSION"
 
 # ---- install missing packages (Arch) ----
-if command -v pacman &>/dev/null; then
+if [ -z "${CI:-}" ] && command -v pacman &>/dev/null; then
     pkgs=(cmake gcc make wget qt6-base qt6-svg qt6-wayland jxrlib)
     if ! pacman -Q "${pkgs[@]}" &>/dev/null; then
         sudo pacman -S --needed "${pkgs[@]}"
