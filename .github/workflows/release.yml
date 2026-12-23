@@ -23,7 +23,7 @@ jobs:
       # git must be installed before checkout to get the commit history
       - name: Install dependencies
         run: |
-          pacman -Syu --noconfirm --needed git github-cli sudo file \
+          pacman -Syu --noconfirm --needed git github-cli sudo file zsync \
             cmake gcc make wget qt6-base qt6-svg qt6-wayland
 
       - uses: actions/checkout@v4
@@ -42,7 +42,7 @@ jobs:
           git log --pretty='- %s (%h)' ${prev:+"$prev..HEAD"} > notes.md
 
           tag="v1.0-build.$GITHUB_RUN_NUMBER"
-          gh release create "$tag" Photopass-*.AppImage \
+          gh release create "$tag" Photopass-*.AppImage Photopass-*.AppImage.zsync \
             --target "$GITHUB_SHA" \
             --title "Photopass $tag" \
             --notes-file notes.md

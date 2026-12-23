@@ -13,9 +13,16 @@ export EXTRA_PLATFORM_PLUGINS="libqwayland.so"
 export EXTRA_QT_MODULES="svg;waylandcompositor"
 export LINUXDEPLOY_OUTPUT_VERSION="$VERSION"
 
+# update info for Gear Lever / AppImageUpdate (uses your GitHub repo)
+repo=$(git remote get-url origin 2>/dev/null | sed -E 's#.*github\.com[:/]##; s#\.git$##' || true)
+repo="${GITHUB_REPOSITORY:-$repo}"
+if [[ "$repo" == */* ]]; then
+    export LDAI_UPDATE_INFORMATION="gh-releases-zsync|${repo%/*}|${repo#*/}|latest|$APP-*x86_64.AppImage.zsync"
+fi
+
 # ---- install missing packages (Arch) ----
 if [ -z "${CI:-}" ] && command -v pacman &>/dev/null; then
-    pkgs=(cmake gcc make wget qt6-base qt6-svg qt6-wayland jxrlib)
+    pkgs=(zsync cmake gcc make wget qt6-base qt6-svg qt6-wayland jxrlib)
     if ! pacman -Q "${pkgs[@]}" &>/dev/null; then
         sudo pacman -S --needed "${pkgs[@]}"
     fi
@@ -42,7 +49,7 @@ for tool in linuxdeploy linuxdeploy-plugin-qt; do
 done
 
 # ---- clean previous builds ----
-rm -rf AppDir build-appimage squashfs-root "$APP"-*.AppImage
+rm -rf AppDir build-appimage squashfs-root "$APP"-*.AppImage "$APP"-*.AppImage.zsync
 
 # ---- build and install into AppDir ----
 cmake -S . -B build-appimage -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
